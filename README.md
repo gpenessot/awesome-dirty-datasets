@@ -107,7 +107,19 @@ Ces datasets sont conçus pour être sales. Pas de solution fournie : c'est toi 
 
 Le meilleur projet portfolio, c'est un dataset sale que tu as rendu exploitable.
 
-Tu veux aller plus loin et transformer tes projets en une vitrine pro qui génère des opportunités ? Jette un oeil à [Portfolio Impactant](https://www.mes-formations-data.fr/formation/portfolio-impactant).
+### La limite de cet exercice
+
+Comparer ton résultat à *une* solution te dit si tu es tombé juste. Ça ne te dit pas
+si ton raisonnement tenait, pourquoi ta jointure a doublé les montants, ni ce que
+tu aurais dû vérifier avant de publier le chiffre.
+
+C'est ce que fait **[Hard Mode](https://www.mes-formations-data.fr/hard-mode)** : tu reprends
+un projet data en vrac, tu ouvres une pull request par semaine, et je relis ton code par
+écrit. Dix semaines, deux dépôts publics, dix revues. Pour ceux qui ont déjà les bases et
+qui bloquent dès qu'il n'y a plus de corrigé.
+
+Et si ton sujet c'est la vitrine plutôt que la technique :
+[Portfolio Impactant](https://www.mes-formations-data.fr/formation/portfolio-impactant).
 
 ---
 
